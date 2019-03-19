@@ -52,7 +52,7 @@
                 
 ## 4. Address - Delete: 
 
--We see all addresses and we can just delete them by pressing "Delete" which is under each of them 
+-We can delete them by pressing "Delete" which is under each of them 
 
 -Or by chosing their id and clicking delete button 
 

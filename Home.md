@@ -1,1 +1,23 @@
-Welcome to the Web-shop wiki!
+  - Administrator site 
+    - Users's CRUD with specific role which define access for website
+    - Books's CRUD with device for uploading pictures
+    - Orders's CRUD with interesting device :) 
+    - Address CRUD
+    - Categories CRUD
+    - Coupon codes CRUD 
+  - Login operations
+    - login to account
+    - user registration - no e-mail confirmation
+    - reset password - send code for e-mail 
+    - reset login - send login for e-mail
+    - If you click to remember-me check-box spring will generate 2 cookies which will authorize your account every time
+    - if you click logout while you are logged spring deleted cookies remember-me
+    - If cookies are incorrect they be deleted
+  - User site
+    - Possibility to change account data like e-mail/password with e-mail authentication 
+    - User data
+  - Shop
+    - Categories site where you can add items to basket
+    - Basket possible to reduce or deleted items 
+    - Accept order with diffrent view for anonymous user and logged user. Order is saved in DB and send to user's email.
+    <br><br>
